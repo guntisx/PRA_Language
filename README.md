@@ -1,6 +1,6 @@
 # PRA-Field 0.4a — Learning to Communicate Reality
 
-The next small experimental milestone after PRA-Field 0.1 (https://github.com/guntisx/PRA_TextWorld), PRA-Garden 0.2 (https://github.com/guntisx/PRA_PiniTree/tree/main) and PRA-Field 0.3. We ask whether a **discrete communication channel** can learn to alter a listener's persistent reality, with no correct message/token labels. Not a demonstration of natural language acquisition, an LLM, or general intelligence.
+The next small experimental milestone after PRA-Field 0.1 (https://github.com/guntisx/PRA_TextWorld), PRA-Garden 0.2 (https://github.com/guntisx/PRA_PiniTree/tree/main) and PRA-Field 0.3 (https://github.com/guntisx/PRA_Village). We ask whether a **discrete communication channel** can learn to alter a listener's persistent reality, with no correct message/token labels. Not a demonstration of natural language acquisition, an LLM, or general intelligence.
 
 ## Run
 
