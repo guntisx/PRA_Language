@@ -1,0 +1,3916 @@
+{
+  "protocol": "PRA-Field 0.4a",
+  "runs": [
+    {
+      "seed": 55,
+      "steps": 1500,
+      "train_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "heldout_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "models": {
+        "path": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 9.068139556300918e-07,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 9.051039816521726e-07,
+            "distinct_messages": 12
+          },
+          "story": {
+            "exact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "fact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "final_exact": 1.0,
+            "final_fact": 1.0
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          ]
+        },
+        "joint": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 7.326705755105462e-08,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 0.0,
+            "changed_fact": 0.0,
+            "unchanged_fact": 0.93,
+            "exact_world": 0.0,
+            "mean_field_mse": 0.0749259813207621,
+            "distinct_messages": 9
+          },
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.7691666666666667,
+              0.5908333333333333,
+              0.46,
+              0.36833333333333335,
+              0.2841666666666667,
+              0.23,
+              0.18083333333333335,
+              0.1375
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.1375
+          },
+          "recombination": 0.1568627450980392,
+          "codebook": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              [
+                0,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                2
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          ]
+        },
+        "focus": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 5.820925568335581e-06,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 0.0,
+            "changed_fact": 0.0,
+            "unchanged_fact": 0.9033333333333333,
+            "exact_world": 0.0,
+            "mean_field_mse": 0.08155357696025008,
+            "distinct_messages": 11
+          },
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.7391666666666666,
+              0.5508333333333333,
+              0.43,
+              0.33,
+              0.25333333333333335,
+              0.19416666666666665,
+              0.15583333333333332,
+              0.13083333333333333
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.13083333333333333
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                2,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                5,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                3
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            [
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          ]
+        },
+        "symbolic": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 0.0,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 0.0,
+            "distinct_messages": 12
+          },
+          "story": {
+            "exact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "fact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "final_exact": 1.0,
+            "final_fact": 1.0
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          ]
+        },
+        "stateless_path": {
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.2941666666666667,
+              0.2866666666666667,
+              0.3075,
+              0.2683333333333333,
+              0.2658333333333333,
+              0.25916666666666666,
+              0.27166666666666667,
+              0.2658333333333333
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.2658333333333333
+          }
+        },
+        "no_message": {
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.045,
+              0.0,
+              0.015,
+              0.0,
+              0.01,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.8333333333333334,
+              0.6941666666666667,
+              0.5991666666666666,
+              0.5291666666666667,
+              0.4533333333333333,
+              0.41583333333333333,
+              0.3516666666666667,
+              0.3233333333333333
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.3233333333333333
+          }
+        }
+      },
+      "selection": {
+        "path": {
+          "selected_restart": 2,
+          "seen_only_candidates": [
+            {
+              "address_value": 0.8333333333333334,
+              "changed_fact": 0.7986111111111112,
+              "unchanged_fact": 1.0,
+              "exact_world": 0.7986111111111112,
+              "mean_field_mse": 0.004631775384780995,
+              "distinct_messages": 22
+            },
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 9.033452597293458e-07,
+              "distinct_messages": 24
+            }
+          ]
+        },
+        "joint": {
+          "selected_restart": 1,
+          "seen_only_candidates": [
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 7.401316613983546e-08,
+              "distinct_messages": 24
+            }
+          ]
+        },
+        "focus": {
+          "selected_restart": 2,
+          "seen_only_candidates": [
+            {
+              "address_value": 0.9583333333333334,
+              "changed_fact": 0.9583333333333334,
+              "unchanged_fact": 1.0,
+              "exact_world": 0.9583333333333334,
+              "mean_field_mse": 0.0018570137844369967,
+              "distinct_messages": 23
+            },
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 5.7973534176738635e-06,
+              "distinct_messages": 24
+            }
+          ]
+        }
+      },
+      "example": {
+        "initial": {
+          "Max": "bench",
+          "Bella": "gate",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "tree",
+          "box": "bench"
+        },
+        "history": [
+          {
+            "edge_id": "t0:e0",
+            "time": 0,
+            "speaker_relation": "Max located_in shelter",
+            "symbols": [
+              "z4",
+              "z4"
+            ],
+            "listener_address": "Max",
+            "listener_value": "shelter",
+            "listener_reality": {
+              "Max": "shelter",
+              "Bella": "gate",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t1:e1",
+            "time": 1,
+            "speaker_relation": "Bella located_in tree",
+            "symbols": [
+              "z0",
+              "z0"
+            ],
+            "listener_address": "Bella",
+            "listener_value": "tree",
+            "listener_reality": {
+              "Max": "shelter",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t2:e0",
+            "time": 2,
+            "speaker_relation": "Max located_in tree",
+            "symbols": [
+              "z4",
+              "z0"
+            ],
+            "listener_address": "Max",
+            "listener_value": "tree",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t3:e4",
+            "time": 3,
+            "speaker_relation": "key located_in gate",
+            "symbols": [
+              "z3",
+              "z3"
+            ],
+            "listener_address": "key",
+            "listener_value": "gate",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t4:e1",
+            "time": 4,
+            "speaker_relation": "Bella located_in pond",
+            "symbols": [
+              "z0",
+              "z2"
+            ],
+            "listener_address": "Bella",
+            "listener_value": "pond",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "pond",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t5:e5",
+            "time": 5,
+            "speaker_relation": "box located_in shelter",
+            "symbols": [
+              "z2",
+              "z4"
+            ],
+            "listener_address": "box",
+            "listener_value": "shelter",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "pond",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "shelter"
+            }
+          }
+        ],
+        "final_reality": {
+          "Max": "tree",
+          "Bella": "pond",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "gate",
+          "box": "shelter"
+        },
+        "reverse_hypothetical": {
+          "Max": "shelter",
+          "Bella": "tree",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "gate",
+          "box": "shelter"
+        }
+      }
+    },
+    {
+      "seed": 66,
+      "steps": 1500,
+      "train_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "heldout_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "models": {
+        "path": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 8.806984101676121e-07,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 8.814534455739388e-07,
+            "distinct_messages": 12
+          },
+          "story": {
+            "exact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "fact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "final_exact": 1.0,
+            "final_fact": 1.0
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          ]
+        },
+        "joint": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 7.240148296682216e-08,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 0.0,
+            "changed_fact": 0.0,
+            "unchanged_fact": 0.8883333333333333,
+            "exact_world": 0.0,
+            "mean_field_mse": 0.08649644407982152,
+            "distinct_messages": 11
+          },
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.005,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.7416666666666667,
+              0.5425,
+              0.4141666666666667,
+              0.30833333333333335,
+              0.23833333333333334,
+              0.19583333333333333,
+              0.15333333333333332,
+              0.12083333333333333
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.12083333333333333
+          },
+          "recombination": 0.12990196078431374,
+          "codebook": [
+            [
+              [
+                5,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                3
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            [
+              [
+                3,
+                5
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          ]
+        },
+        "focus": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 6.0656356393802875e-06,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 0.0,
+            "changed_fact": 0.0,
+            "unchanged_fact": 0.8891666666666667,
+            "exact_world": 0.0,
+            "mean_field_mse": 0.08541909025305827,
+            "distinct_messages": 11
+          },
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.7516666666666667,
+              0.5608333333333333,
+              0.43166666666666664,
+              0.3325,
+              0.2725,
+              0.23166666666666666,
+              0.18916666666666668,
+              0.14833333333333334
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.14833333333333334
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                4
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                1,
+                3
+              ]
+            ],
+            [
+              [
+                5,
+                4
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          ]
+        },
+        "symbolic": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 0.0,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 0.0,
+            "distinct_messages": 12
+          },
+          "story": {
+            "exact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "fact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "final_exact": 1.0,
+            "final_fact": 1.0
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          ]
+        },
+        "stateless_path": {
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.29583333333333334,
+              0.2991666666666667,
+              0.30666666666666664,
+              0.2833333333333333,
+              0.2891666666666667,
+              0.2633333333333333,
+              0.2683333333333333,
+              0.2633333333333333
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.2633333333333333
+          }
+        },
+        "no_message": {
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.045,
+              0.0,
+              0.01,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.8333333333333334,
+              0.7,
+              0.6083333333333333,
+              0.5241666666666667,
+              0.46416666666666667,
+              0.41083333333333333,
+              0.3725,
+              0.3308333333333333
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.3308333333333333
+          }
+        }
+      },
+      "selection": {
+        "path": {
+          "selected_restart": 1,
+          "seen_only_candidates": [
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 8.867649413451693e-07,
+              "distinct_messages": 24
+            }
+          ]
+        },
+        "joint": {
+          "selected_restart": 2,
+          "seen_only_candidates": [
+            {
+              "address_value": 0.9583333333333334,
+              "changed_fact": 0.9583333333333334,
+              "unchanged_fact": 1.0,
+              "exact_world": 0.9583333333333334,
+              "mean_field_mse": 0.0011575358848725495,
+              "distinct_messages": 23
+            },
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 7.213722343848015e-08,
+              "distinct_messages": 24
+            }
+          ]
+        },
+        "focus": {
+          "selected_restart": 2,
+          "seen_only_candidates": [
+            {
+              "address_value": 0.875,
+              "changed_fact": 0.875,
+              "unchanged_fact": 1.0,
+              "exact_world": 0.875,
+              "mean_field_mse": 0.005486260359263141,
+              "distinct_messages": 23
+            },
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 6.056452870192381e-06,
+              "distinct_messages": 24
+            }
+          ]
+        }
+      },
+      "example": {
+        "initial": {
+          "Max": "bench",
+          "Bella": "gate",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "tree",
+          "box": "bench"
+        },
+        "history": [
+          {
+            "edge_id": "t0:e0",
+            "time": 0,
+            "speaker_relation": "Max located_in shelter",
+            "symbols": [
+              "z3",
+              "z4"
+            ],
+            "listener_address": "Max",
+            "listener_value": "shelter",
+            "listener_reality": {
+              "Max": "shelter",
+              "Bella": "gate",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t1:e1",
+            "time": 1,
+            "speaker_relation": "Bella located_in tree",
+            "symbols": [
+              "z0",
+              "z1"
+            ],
+            "listener_address": "Bella",
+            "listener_value": "tree",
+            "listener_reality": {
+              "Max": "shelter",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t2:e0",
+            "time": 2,
+            "speaker_relation": "Max located_in tree",
+            "symbols": [
+              "z3",
+              "z1"
+            ],
+            "listener_address": "Max",
+            "listener_value": "tree",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t3:e4",
+            "time": 3,
+            "speaker_relation": "key located_in gate",
+            "symbols": [
+              "z4",
+              "z2"
+            ],
+            "listener_address": "key",
+            "listener_value": "gate",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t4:e1",
+            "time": 4,
+            "speaker_relation": "Bella located_in pond",
+            "symbols": [
+              "z0",
+              "z5"
+            ],
+            "listener_address": "Bella",
+            "listener_value": "pond",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "pond",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t5:e5",
+            "time": 5,
+            "speaker_relation": "box located_in shelter",
+            "symbols": [
+              "z1",
+              "z4"
+            ],
+            "listener_address": "box",
+            "listener_value": "shelter",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "pond",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "shelter"
+            }
+          }
+        ],
+        "final_reality": {
+          "Max": "tree",
+          "Bella": "pond",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "gate",
+          "box": "shelter"
+        },
+        "reverse_hypothetical": {
+          "Max": "shelter",
+          "Bella": "tree",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "gate",
+          "box": "shelter"
+        }
+      }
+    },
+    {
+      "seed": 77,
+      "steps": 1500,
+      "train_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          4
+        ]
+      ],
+      "heldout_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "models": {
+        "path": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 1.059769153641881e-06,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 1.0537264082933642e-06,
+            "distinct_messages": 12
+          },
+          "story": {
+            "exact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "fact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "final_exact": 1.0,
+            "final_fact": 1.0
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                0
+              ]
+            ],
+            [
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                0
+              ]
+            ],
+            [
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                0
+              ]
+            ],
+            [
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          ]
+        },
+        "joint": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 7.044467384773402e-08,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 0.0,
+            "changed_fact": 0.0,
+            "unchanged_fact": 0.8816666666666667,
+            "exact_world": 0.0,
+            "mean_field_mse": 0.08834495379688342,
+            "distinct_messages": 10
+          },
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.005,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.725,
+              0.5366666666666666,
+              0.4008333333333333,
+              0.3075,
+              0.22083333333333333,
+              0.17666666666666667,
+              0.155,
+              0.11833333333333333
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.11833333333333333
+          },
+          "recombination": 0.09313725490196079,
+          "codebook": [
+            [
+              [
+                3,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                0,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                1,
+                5
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ]
+        },
+        "focus": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 6.1256434447003335e-06,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 0.0,
+            "changed_fact": 0.0,
+            "unchanged_fact": 0.9166666666666666,
+            "exact_world": 0.0,
+            "mean_field_mse": 0.07787500739081879,
+            "distinct_messages": 11
+          },
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.7466666666666667,
+              0.5666666666666667,
+              0.44083333333333335,
+              0.35333333333333333,
+              0.26416666666666666,
+              0.21333333333333335,
+              0.17,
+              0.13666666666666666
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.13666666666666666
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            [
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            [
+              [
+                5,
+                5
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ],
+            [
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            [
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                5
+              ]
+            ]
+          ]
+        },
+        "symbolic": {
+          "train": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 0.0,
+            "distinct_messages": 24
+          },
+          "heldout": {
+            "address_value": 1.0,
+            "changed_fact": 1.0,
+            "unchanged_fact": 1.0,
+            "exact_world": 1.0,
+            "mean_field_mse": 0.0,
+            "distinct_messages": 12
+          },
+          "story": {
+            "exact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "fact_by_step": [
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "final_exact": 1.0,
+            "final_fact": 1.0
+          },
+          "recombination": 1.0,
+          "codebook": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            [
+              [
+                2,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ],
+            [
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            [
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          ]
+        },
+        "stateless_path": {
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.3225,
+              0.2816666666666667,
+              0.2775,
+              0.2633333333333333,
+              0.265,
+              0.2775,
+              0.2708333333333333,
+              0.26166666666666666
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.26166666666666666
+          }
+        },
+        "no_message": {
+          "story": {
+            "exact_by_step": [
+              0.0,
+              0.075,
+              0.0,
+              0.005,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fact_by_step": [
+              0.8333333333333334,
+              0.7108333333333333,
+              0.61,
+              0.5375,
+              0.4558333333333333,
+              0.4025,
+              0.3725,
+              0.3358333333333333
+            ],
+            "final_exact": 0.0,
+            "final_fact": 0.3358333333333333
+          }
+        }
+      },
+      "selection": {
+        "path": {
+          "selected_restart": 1,
+          "seen_only_candidates": [
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 1.060491032630532e-06,
+              "distinct_messages": 24
+            }
+          ]
+        },
+        "joint": {
+          "selected_restart": 1,
+          "seen_only_candidates": [
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 6.970369447550597e-08,
+              "distinct_messages": 24
+            }
+          ]
+        },
+        "focus": {
+          "selected_restart": 1,
+          "seen_only_candidates": [
+            {
+              "address_value": 1.0,
+              "changed_fact": 1.0,
+              "unchanged_fact": 1.0,
+              "exact_world": 1.0,
+              "mean_field_mse": 6.112627979783256e-06,
+              "distinct_messages": 24
+            }
+          ]
+        }
+      },
+      "example": {
+        "initial": {
+          "Max": "bench",
+          "Bella": "gate",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "tree",
+          "box": "bench"
+        },
+        "history": [
+          {
+            "edge_id": "t0:e0",
+            "time": 0,
+            "speaker_relation": "Max located_in shelter",
+            "symbols": [
+              "z3",
+              "z5"
+            ],
+            "listener_address": "Max",
+            "listener_value": "shelter",
+            "listener_reality": {
+              "Max": "shelter",
+              "Bella": "gate",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t1:e1",
+            "time": 1,
+            "speaker_relation": "Bella located_in tree",
+            "symbols": [
+              "z0",
+              "z4"
+            ],
+            "listener_address": "Bella",
+            "listener_value": "tree",
+            "listener_reality": {
+              "Max": "shelter",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t2:e0",
+            "time": 2,
+            "speaker_relation": "Max located_in tree",
+            "symbols": [
+              "z3",
+              "z4"
+            ],
+            "listener_address": "Max",
+            "listener_value": "tree",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "tree",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t3:e4",
+            "time": 3,
+            "speaker_relation": "key located_in gate",
+            "symbols": [
+              "z4",
+              "z3"
+            ],
+            "listener_address": "key",
+            "listener_value": "gate",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "tree",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t4:e1",
+            "time": 4,
+            "speaker_relation": "Bella located_in pond",
+            "symbols": [
+              "z0",
+              "z2"
+            ],
+            "listener_address": "Bella",
+            "listener_value": "pond",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "pond",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "bench"
+            }
+          },
+          {
+            "edge_id": "t5:e5",
+            "time": 5,
+            "speaker_relation": "box located_in shelter",
+            "symbols": [
+              "z2",
+              "z5"
+            ],
+            "listener_address": "box",
+            "listener_value": "shelter",
+            "listener_reality": {
+              "Max": "tree",
+              "Bella": "pond",
+              "ball": "shelter",
+              "cup": "pond",
+              "key": "gate",
+              "box": "shelter"
+            }
+          }
+        ],
+        "final_reality": {
+          "Max": "tree",
+          "Bella": "pond",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "gate",
+          "box": "shelter"
+        },
+        "reverse_hypothetical": {
+          "Max": "shelter",
+          "Bella": "tree",
+          "ball": "shelter",
+          "cup": "pond",
+          "key": "gate",
+          "box": "shelter"
+        }
+      }
+    }
+  ],
+  "summary": {
+    "path": {
+      "train": {
+        "address_value": 1.0,
+        "changed_fact": 1.0,
+        "unchanged_fact": 1.0,
+        "exact_world": 1.0,
+        "mean_field_mse": 9.49093839813195e-07,
+        "distinct_messages": 24.0
+      },
+      "heldout": {
+        "address_value": 1.0,
+        "changed_fact": 1.0,
+        "unchanged_fact": 1.0,
+        "exact_world": 1.0,
+        "mean_field_mse": 9.467612785064918e-07,
+        "distinct_messages": 12.0
+      },
+      "recombination": 1.0,
+      "story": {
+        "exact_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "fact_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "final_exact": 1.0,
+        "final_fact": 1.0
+      }
+    },
+    "joint": {
+      "train": {
+        "address_value": 1.0,
+        "changed_fact": 1.0,
+        "unchanged_fact": 1.0,
+        "exact_world": 1.0,
+        "mean_field_mse": 7.203773812187027e-08,
+        "distinct_messages": 24.0
+      },
+      "heldout": {
+        "address_value": 0.0,
+        "changed_fact": 0.0,
+        "unchanged_fact": 0.9,
+        "exact_world": 0.0,
+        "mean_field_mse": 0.08325579306582234,
+        "distinct_messages": 10.0
+      },
+      "recombination": 0.12663398692810457,
+      "story": {
+        "exact_by_step": [
+          0.0,
+          0.0033333333333333335,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fact_by_step": [
+          0.7452777777777778,
+          0.5566666666666666,
+          0.42500000000000004,
+          0.3280555555555556,
+          0.24777777777777776,
+          0.20083333333333334,
+          0.16305555555555554,
+          0.12555555555555556
+        ],
+        "final_exact": 0.0,
+        "final_fact": 0.12555555555555556
+      }
+    },
+    "focus": {
+      "train": {
+        "address_value": 1.0,
+        "changed_fact": 1.0,
+        "unchanged_fact": 1.0,
+        "exact_world": 1.0,
+        "mean_field_mse": 6.004068217472068e-06,
+        "distinct_messages": 24.0
+      },
+      "heldout": {
+        "address_value": 0.0,
+        "changed_fact": 0.0,
+        "unchanged_fact": 0.9030555555555555,
+        "exact_world": 0.0,
+        "mean_field_mse": 0.08161589153470904,
+        "distinct_messages": 11.0
+      },
+      "recombination": 1.0,
+      "story": {
+        "exact_by_step": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fact_by_step": [
+          0.7458333333333332,
+          0.5594444444444444,
+          0.43416666666666665,
+          0.33861111111111114,
+          0.26333333333333336,
+          0.21305555555555555,
+          0.17166666666666666,
+          0.1386111111111111
+        ],
+        "final_exact": 0.0,
+        "final_fact": 0.1386111111111111
+      }
+    },
+    "symbolic": {
+      "train": {
+        "address_value": 1.0,
+        "changed_fact": 1.0,
+        "unchanged_fact": 1.0,
+        "exact_world": 1.0,
+        "mean_field_mse": 0.0,
+        "distinct_messages": 24.0
+      },
+      "heldout": {
+        "address_value": 1.0,
+        "changed_fact": 1.0,
+        "unchanged_fact": 1.0,
+        "exact_world": 1.0,
+        "mean_field_mse": 0.0,
+        "distinct_messages": 12.0
+      },
+      "recombination": 1.0,
+      "story": {
+        "exact_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "fact_by_step": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "final_exact": 1.0,
+        "final_fact": 1.0
+      }
+    },
+    "stateless_path": {
+      "story": {
+        "exact_by_step": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "fact_by_step": [
+          0.3041666666666667,
+          0.28916666666666674,
+          0.2972222222222222,
+          0.27166666666666667,
+          0.2733333333333333,
+          0.26666666666666666,
+          0.2702777777777778,
+          0.2636111111111111
+        ],
+        "final_exact": 0.0,
+        "final_fact": 0.2636111111111111
+      }
+    },
+    "no_message": {
+      "story": {
+        "exact_by_step": [
+          0.0,
+          0.05499999999999999,
+          0.0,
+          0.01,
+          0.0,
+          0.0033333333333333335,
+          0.0,
+          0.0
+        ],
+        "fact_by_step": [
+          0.8333333333333334,
+          0.7016666666666667,
+          0.6058333333333333,
+          0.5302777777777777,
+          0.4577777777777778,
+          0.40972222222222227,
+          0.3655555555555556,
+          0.32999999999999996
+        ],
+        "final_exact": 0.0,
+        "final_fact": 0.32999999999999996
+      }
+    }
+  },
+  "dialect_alignment": {
+    "grounded_seen_pairs": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "comparisons": [
+      {
+        "source_seed": 55,
+        "target_seed": 66,
+        "consistent": true,
+        "raw_code_match": 0.0,
+        "aligned_code_match": 1.0
+      },
+      {
+        "source_seed": 55,
+        "target_seed": 77,
+        "consistent": true,
+        "raw_code_match": 0.4166666666666667,
+        "aligned_code_match": 1.0
+      },
+      {
+        "source_seed": 66,
+        "target_seed": 55,
+        "consistent": true,
+        "raw_code_match": 0.0,
+        "aligned_code_match": 1.0
+      },
+      {
+        "source_seed": 66,
+        "target_seed": 77,
+        "consistent": true,
+        "raw_code_match": 0.08333333333333333,
+        "aligned_code_match": 1.0
+      },
+      {
+        "source_seed": 77,
+        "target_seed": 55,
+        "consistent": true,
+        "raw_code_match": 0.4166666666666667,
+        "aligned_code_match": 1.0
+      },
+      {
+        "source_seed": 77,
+        "target_seed": 66,
+        "consistent": true,
+        "raw_code_match": 0.08333333333333333,
+        "aligned_code_match": 1.0
+      }
+    ],
+    "raw_mean": 0.16666666666666666,
+    "aligned_mean": 1.0
+  }
+}
